@@ -152,13 +152,12 @@ const TEAMS = [
   {id:"merv",    label:"Mervyn Morris", n:"EB · Fri 8:30am", slot:"eb"},
   {id:"bcsf",    label:"Bay Club SF",   n:"SF · Fri 1:30pm", slot:"sf"},
   {id:"goldman", label:"Goldman TC",    n:"SF · Fri 1:30pm", slot:"sf"},
-  {id:"sierra",  label:"Sierra View",   n:"SA · Sat 10:00am", slot:"sa", pending:true},
-  {id:"goldriv", label:"Gold River",    n:"SA · Sat 10:00am", slot:"sa", pending:true},
+  {id:"sierra",  label:"Sierra View",   n:"SA · Sat 10:00am", slot:"sa"},
 ];
 const SLOTS = [
-  {id:"eb", label:"East Bay", when:"Fri Jan 22 · 8:30am", why:"Washington Pk (1st, 8–2) and Mervyn Morris (2nd, 7–3) both go to Sectionals — EB has a wildcard. One is in our flight, the other in Flight 1; NorCal places them at random after the playoffs. Scout both."},
-  {id:"sf", label:"San Francisco", when:"Fri Jan 22 · 1:30pm", why:"Bay Club SF (1st, 8–2) and Goldman (2nd, 6–4) are both already marked “Sectional” — SF has a wildcard. One of them is in our flight. Scout both."},
-  {id:"sa", label:"Sacramento", when:"Sat Jan 23 · 10:00am", why:"Only two SA teams and no wildcard, so the playoff decides it: Sierra View (7–3) vs Gold River (3–7). Not played yet — this slot stays blank until there's a winner.", pending:true},
+  {id:"eb", label:"East Bay", when:"Fri Jan 22 · 8:30am", why:"Washington Pk (1st, 8–2) and Mervyn Morris (2nd, 7–3) are both now marked “Sectional” — EB has a wildcard. One is in our flight; NorCal hasn't posted which. Scout both."},
+  {id:"sf", label:"San Francisco", when:"Fri Jan 22 · 1:30pm", why:"Bay Club SF (1st, 8–2) and Goldman (2nd, 6–4) are both marked “Sectional” — SF has a wildcard. One of them is in our flight; NorCal hasn't posted which. Scout both."},
+  {id:"sa", label:"Sacramento", when:"Sat Jan 23 · 10:00am", why:"Sierra View (1st, 7–3) is Sacramento's team — NorCal now marks them “Sectional” and Gold River's season is over. No playoff scorecard was posted."},
 ];
 const OPP = TEAMS.filter(t => t.id !== "us" && !t.pending);
 const SHOWN = TEAMS.filter(t => !t.pending);
